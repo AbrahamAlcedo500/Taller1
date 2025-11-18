@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Pendiente de la Recta</title>
+  <script src="js/Soluciones.js"></script>
+  <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+
+  <nav>
+    <ul>
+      <li><a href="index.html">Inicio</a></li>
+      <li><a href="Problema1.html">Entrada al Parque</a></li>
+      <li><a href="Problema2.html">Categoría Empleado</a></li>
+      <li><a href="Problema3.html">Pendiente de Recta</a></li>
+      <li><a href="Problema4.html">Estado del Clima</a></li>
+    </ul>
+  </nav>
+
+  <main>
+    <h1>Pendiente de la Recta</h1>
+
+    <form onsubmit="return false">
+      <label for="x1">x₁:</label><br>
+      <input type="number" id="x1"><br><br>
+
+      <label for="y1">y₁:</label><br>
+      <input type="number" id="y1"><br><br>
+
+      <label for="x2">x₂:</label><br>
+      <input type="number" id="x2"><br><br>
+
+      <label for="y2">y₂:</label><br>
+      <input type="number" id="y2"><br><br>
+
+      <button type="button" onclick="calcularPendiente()">Calcular pendiente</button><br><br>
+
+      <div id="resultadoPendiente"></div>
+    </form>
+  </main>
+
+</body>
+</html>

@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Estado del Clima</title>
+  <script src="js/Soluciones.js"></script>
+  <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+
+  <nav>
+    <ul>
+      <li><a href="index.html">Inicio</a></li>
+      <li><a href="Problema1.html">Entrada al Parque</a></li>
+      <li><a href="Problema2.html">Categoría Empleado</a></li>
+      <li><a href="Problema3.html">Pendiente de Recta</a></li>
+      <li><a href="Problema4.html">Estado del Clima</a></li>
+    </ul>
+  </nav>
+
+  <main>
+    <h1>Estado del Clima</h1>
+
+    <form onsubmit="return false">
+      <label for="temperatura">Temperatura (°C):</label><br>
+      <input type="number" id="temperatura"><br><br>
+
+      <label for="humedad">Humedad relativa (%):</label><br>
+      <input type="number" id="humedad"><br><br>
+
+      <button type="button" onclick="evaluarClima()">Evaluar clima</button><br><br>
+
+      <div id="resultadoClima"></div>
+    </form>
+  </main>
+
+</body>
+</html>
