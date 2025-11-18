@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Entrada al Parque</title>
+  <script src="js/Soluciones.js"></script>
+  <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+
+  <nav>
+    <ul>
+      <li><a href="index.html">Inicio</a></li>
+      <li><a href="Problema1.html">Entrada al Parque</a></li>
+      <li><a href="Problema2.html">Categoría Empleado</a></li>
+      <li><a href="Problema3.html">Pendiente de Recta</a></li>
+      <li><a href="Problema4.html">Estado del Clima</a></li>
+    </ul>
+  </nav>
+
+  <main>
+    <h1>Costo de Entrada al Parque</h1>
+
+    <form onsubmit="return false">
+      <label for="edad">Ingrese su edad:</label><br>
+      <input type="number" id="edad" name="edad" min="0" required><br><br>
+
+      <button type="button" onclick="calcularEntrada()">Calcular costo</button><br><br>
+
+      <div id="resultadoEntrada"></div>
+    </form>
+  </main>
+
+</body>
+</html>
